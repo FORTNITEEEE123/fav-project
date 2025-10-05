@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Rajdhani:wght@600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #050505;
+  color: #e0e0e0;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+header {
+  background-color: #0f0f0f;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #0f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+header a {
+  font-family: 'Rajdhani', sans-serif;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.2em;
+  margin-right: 30px;
+  letter-spacing: 1px;
+  transition: color 0.4s ease-in-out, text-shadow 0.4s ease-in-out;
+}
+
+header a:hover {
+  color: #0f0;
+  text-shadow: 0 0 8px #0f0;
+}
+
+.log-signin a {
+  border: 2px solid #0f0;
+  padding: 12px 24px;
+  border-radius: 50px;
+  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+}
+
+.log-signin a:hover {
+  background-color: #0f0;
+  color: #000;
+  transform: scale(1.05);
+}
+
+h2 {
+  font-family: 'Rajdhani', sans-serif;
+  color: #0f0;
+  text-align: center;
+  margin: 80px 0 40px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 2.2em;
+  text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+}
+
+#used\?,
+#fun-facts {
+  max-width: 1000px;
+  margin: 0 auto 80px;
+  padding: 40px;
+  background-color: #0f0f0f;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.1);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 30px;
+}
+
+#used\? h3,
+#fun-facts h3 {
+  background-color: #1a1a1a;
+  border-left: 5px solid #0f0;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 1.1em;
+  color: #e0e0e0;
+  transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+
+#used\? h3:hover,
+#fun-facts h3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 255, 0, 0.3);
+}
+
+#used\? h3::first-line {
+  color: #0f0;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+#fun-facts h3 .py, #fun-facts h3 .html, #fun-facts h3 .css, #fun-facts h3 .js, #fun-facts h3 .lua {
+  color: #0f0;
+  font-weight: 600;
+}
+
+#colorButton {
+  display: block;
+  margin: 40px auto 80px;
+  padding: 15px 30px;
+  background-color: #0f0;
+  color: #000;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: background-color 0.4s ease-in-out, transform 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 255, 0, 0.4);
+}
+
+#colorButton:hover {
+  background-color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.6);
+}
+
+#img {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 2rem;
+padding: 2rem;
+}
+
+#img img {
+max-width: 150px;
+max-height: 150px;
+object-fit: contain;
+padding: 1rem;
+border-radius: 10px;
+box-shadow: 0 4px 6px rgb(34, 255, 5);
+transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out, rotate 0.3s ease-in-out;
+opacity: 0;
+animation: fadeIn 1s ease-in-out forwards;
+background-color: transparent;
+}
+
+#img img:hover {
+transform: scale(1.1);
+box-shadow: 0 8px 12px rgb(255, 255, 255);
+rotate: 10deg;
+}
+
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(20px);
+}
+}
+

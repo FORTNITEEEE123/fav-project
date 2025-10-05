@@ -1,0 +1,100 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #050505;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+section {
+  background-color: #0f0f0f;
+  max-width: 500px;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.1);
+  transition: box-shadow 0.5s ease-out;
+}
+
+section:hover {
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.3);
+}
+
+h1 {
+  color: #0f0;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+div {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 95%;
+  padding: 15px;
+  border: 2px solid #0f0;
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  border-radius: 10px;
+  transition: border-color 0.4s ease-in-out;
+}
+
+input:focus {
+  outline: none;
+  border-color: white;
+}
+
+button {
+  width: 100%;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.4s ease-out, box-shadow 0.4s ease-out;
+}
+
+button a {
+  display: block;
+  padding: 15px 30px;
+  background-color: #0f0;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px;
+}
+
+button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 255, 0, 0.4);
+}
+
+button:hover a {
+  background-color: white;
+}
+
+.signup-link {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.signup-link a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.4s ease-out;
+}
+
+.signup-link a:hover {
+  color: #0f0;
+}
